@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webby Search Audit & Repair"
+  short_description: "Evidence-led search audits and staged website repairs"
+  default_prompt: "Use $webby-search-audit-repair to audit this website and prepare evidence-led staged fixes."
